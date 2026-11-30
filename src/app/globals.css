@@ -41,17 +41,36 @@ select {
   z-index: 20;
   border-bottom: 1px solid rgba(34, 33, 31, 0.08);
 }
+/* Header logo */
 .brand {
   display: flex;
-  width: 145px;
-  height: 74px;
+  width: 190px;
+  height: 90px;
   align-items: center;
-  overflow: hidden;
+  overflow: visible;
+  flex-shrink: 0;
 }
+
 .brand img {
   width: 100%;
   height: 100%;
   object-fit: contain;
+}
+
+/* Mobile logo */
+@media (max-width: 760px) {
+  .brand {
+    width: 205px;
+    height: 100px;
+  }
+
+  .brand img {
+    object-fit: contain;
+  }
+
+  .site-header {
+    min-height: 100px;
+  }
 }
 .nav {
   display: flex;
@@ -614,6 +633,39 @@ img {
   .site-header {
     padding: 0 6vw;
   }
+  /* M² Interiors header logo */
+.site-header .brand {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  width: 240px;
+  height: 85px;
+  flex-shrink: 0;
+  overflow: visible;
+}
+
+.site-header .brand img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: left center;
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .site-header .brand {
+    width: 210px;
+    height: 78px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 760px) {
+  .site-header .brand {
+    width: 210px;
+    height: 82px;
+  }
+}
   .intro {
     grid-template-columns: 0.25fr 1fr;
     gap: 5vw;
@@ -4970,4 +5022,48 @@ body {
   .gallery-category-card-title > span:last-child { font-size: 7px; }
   .gallery-back-link { margin-bottom: 34px; }
   .gallery-back-inline { align-self: flex-start; }
+}
+
+/* Final header logo sizing — overrides earlier brand-size declarations */
+.site-header {
+  min-height: 96px;
+}
+
+.site-header .brand {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  width: 260px !important;
+  height: 88px !important;
+  flex: 0 0 260px;
+  overflow: visible;
+}
+
+.site-header .brand img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: left center;
+}
+
+@media (max-width: 1024px) {
+  .site-header .brand {
+    width: 220px !important;
+    height: 82px !important;
+    flex-basis: 220px;
+  }
+}
+
+@media (max-width: 650px) {
+  .site-header {
+    min-height: 82px;
+    height: 82px;
+  }
+
+  .site-header .brand {
+    width: 190px !important;
+    height: 72px !important;
+    flex-basis: 190px;
+  }
 }
