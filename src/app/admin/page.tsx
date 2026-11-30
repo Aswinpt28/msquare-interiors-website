@@ -321,7 +321,7 @@ export default function AdminPage() {
         <div className="admin-brand">
           <img
             className="admin-brand-logo"
-            src="/images/m2-admin-logo.png"
+            src="/images/Msquare Logo 2.png"
             alt="M Square Interiors — Spaces That Inspire"
           />
           <button

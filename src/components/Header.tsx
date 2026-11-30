@@ -16,10 +16,10 @@ export default function Header() {
     <header className="site-header">
       <Link href="/" className="brand" aria-label="M Square Interiors home">
         <Image
-          src="/images/m2-logo-dark.png"
+          src="/images/Msquare Black1.png"
           alt="M2 Interiors — Spaces That Inspire"
           width={190}
-          height={95}
+          height={98}
           priority
         />
       </Link>

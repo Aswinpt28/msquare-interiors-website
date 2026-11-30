@@ -4127,9 +4127,9 @@ body {
 .admin-brand-logo {
   display: block;
   width: 100%;
-  max-width: 188px;
+  max-width: 208px;
   height: 94px;
-  object-fit: contain;
+  object-fit: cover;
   object-position: left center;
 }
 @media (max-width: 700px) {

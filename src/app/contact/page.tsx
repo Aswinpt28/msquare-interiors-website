@@ -83,7 +83,7 @@ export default function Contact() {
         </div>
         <div className="contact-lux-image">
           <img
-            src="/images/brand-logo.jpg"
+            src="/images/Msquare Black2.png"
             alt="M Square Interiors residential interior"
           />
           <div className="contact-image-note">

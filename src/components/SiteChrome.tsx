@@ -44,7 +44,7 @@ export default function SiteChrome({ children }: { children: React.ReactNode }) 
           <div className="m2-loader-content">
             <div className="m2-loader-mark">
               <span className="m2-loader-orbit" />
-              <img src="/images/m2-logo-dark.png" alt="M Square Interiors" />
+              <img src="/images/Icon Black.png" alt="M Square Interiors" />
             </div>
             <p className="m2-loader-caption">M SQUARE INTERIORS</p>
             <div className="m2-loader-track"><span /></div>
