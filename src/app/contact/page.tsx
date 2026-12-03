@@ -83,7 +83,7 @@ export default function Contact() {
         </div>
         <div className="contact-lux-image">
           <img
-            src="/images/Msquare Black2.png"
+            src="/images/Transparent61.png"
             alt="M Square Interiors residential interior"
           />
           <div className="contact-image-note">
@@ -106,15 +106,24 @@ export default function Contact() {
             details and our studio will get back to you.
           </p>
           <div className="contact-info-list">
-            <a>
+            <div>
               <span className="contact-info-icon">
                 <Mail size={17} />
               </span>
               <span>
                 <small>WRITE TO US</small>
-                <b>hello@msquareinteriors.com</b>
+                <b>info@msquareinteriors.store</b>
               </span>
               {/* <ArrowUpRight size={16} /> */}
+            </div>
+            <a href="tel:+918075531166">
+              <span className="contact-info-icon">
+                <Phone size={17} />
+              </span>
+              <span>
+                <small>CALL US</small>
+                <b>+91 8075531166</b>
+              </span>
             </a>
             <div>
               <span className="contact-info-icon">

@@ -268,9 +268,23 @@ export default function AdminPage() {
   }
   if (checking)
     return (
-      <main className="admin-shell">
-        <p>Loading studio dashboard…</p>
-      </main>
+      <div
+        className="m2-loader"
+        role="status"
+        aria-label="Loading M Square Interiors"
+      >
+        <div className="m2-loader-content">
+          <div className="m2-loader-mark">
+            <span className="m2-loader-orbit" />
+            <img src="/images/Transparent8.png" alt="M Square Interiors" />
+          </div>
+          <p className="m2-loader-caption">M SQUARE INTERIORS</p>
+          <div className="m2-loader-track">
+            <span />
+          </div>
+          <span className="m2-loader-subtitle">CRAFTING YOUR EXPERIENCE</span>
+        </div>
+      </div>
     );
   if (!logged)
     return (
@@ -321,7 +335,7 @@ export default function AdminPage() {
         <div className="admin-brand">
           <img
             className="admin-brand-logo"
-            src="/images/Msquare Logo 2.png"
+            src="/images/Transparent6.png"
             alt="M Square Interiors — Spaces That Inspire"
           />
           <button
@@ -385,7 +399,11 @@ export default function AdminPage() {
             <button onClick={() => refreshAll()} title="Refresh dashboard">
               <RefreshCw size={16} />
             </button>
-            <span className="admin-avatar">M Square</span>
+            <img
+              src="Transparent8.png"
+              // alt="M² Interiors Logo"
+              className="admin-avatar"
+            />
           </div>
         </header>
         {error && (
@@ -410,7 +428,8 @@ export default function AdminPage() {
                   Good to see you <em>back.</em>
                 </h2>
                 <p>
-                  Manage the digital presence of M Square Interiors from one place.
+                  Manage the digital presence of M Square Interiors from one
+                  place.
                 </p>
               </div>
               <span>CONTENT MANAGEMENT / 2026</span>
